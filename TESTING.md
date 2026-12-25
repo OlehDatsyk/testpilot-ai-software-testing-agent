@@ -7,7 +7,7 @@ All results below were produced on **2026-11-08** from the code in this reposito
 | Item | Version |
 |---|---|
 | OS | Windows 11 Home (10.0.26200) |
-| Python | 3.12.10 (venv) · pytest 8.3 |
+| Python | 3.12.10 (venv) · pytest 9 |
 | Node.js / npm | 24.20.0 / 11.19.0 · Vitest 3.2.4 · TypeScript 5.6.3 |
 | Docker | 29.9.2 (Linux engine) · runner image `testpilot-runner:latest` built from `execution-runner/` |
 | PostgreSQL | 16 (`postgres:16-alpine`), tests run from a `python:3.12-slim` container |
