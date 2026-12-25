@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { GitCompare, Play, PlayCircle, ShieldAlert } from 'lucide-react';
 import { api } from '../services/api';
 import { errorMessage, useAsync } from '../hooks/useAsync';

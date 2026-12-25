@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router';
 import { ArrowLeft, Bot, Bug, ChevronDown, ChevronRight, FileText, Square } from 'lucide-react';
 import { api } from '../services/api';
 import { useApp } from '../hooks/AppContext';

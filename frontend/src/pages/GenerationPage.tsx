@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Check, ChevronDown, ChevronRight, Download, FlaskConical, Pencil, Sparkles, X } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { api } from '../services/api';
 import { useApp } from '../hooks/AppContext';
 import { errorMessage, useAsync } from '../hooks/useAsync';

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { Activity, FolderGit2, Sparkles } from 'lucide-react';
 import { Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import { api } from '../services/api';
@@ -7,7 +7,7 @@ import { useAsync } from '../hooks/useAsync';
 import type { Overview, Project, Trends } from '../types/api';
 import { Badge, Button, Card, EmptyState, ErrorNote, PageHeader, SeverityBadge, Spinner, Stat, StatusBadge } from '../components/ui';
 import { humanize, passRate, pct, SEVERITIES, timeAgo } from '../utils/format';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useState } from 'react';
 import { errorMessage } from '../hooks/useAsync';
 
