@@ -27,7 +27,7 @@ For each run the worker:
 | Writable scratch only | `--tmpfs /tmp:rw,noexec,nosuid,size=64m` |
 | No Linux capabilities | `--cap-drop ALL` |
 | No privilege escalation (setuid) | `--security-opt no-new-privileges` |
-| Unprivileged user | `--user 65534:65534` (nobody) |
+| Unprivileged user | `--user 65534:65534` (nobody); the runner sets umask 0 so the worker (a different uid) can still clean up what it writes inside the job directory |
 | Process limit (fork bombs) | `--pids-limit 128` (`EXECUTION_PIDS_LIMIT`) |
 | Memory limit, no swap | `--memory 512m --memory-swap 512m` (`EXECUTION_MEMORY_MB`) |
 | CPU limit | `--cpus 1.0` (`EXECUTION_CPUS`) |

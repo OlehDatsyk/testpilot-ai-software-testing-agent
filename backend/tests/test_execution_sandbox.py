@@ -5,7 +5,9 @@ never reported as passed in that case.
 """
 import io
 import os
+import shutil
 import zipfile
+from pathlib import Path
 
 import pytest
 
@@ -72,6 +74,13 @@ def test_demo_javascript_with_vitest(client, auth, demo_project):
     assert run["total"] >= 5, (run, results)
     assert run["status"] == "passed", [r for r in results if r["status"] != "passed"]
     assert run["coverage"] and run["coverage"]["tool"] == "vitest (v8)"
+
+    # Everything the container (uid 65534) wrote must stay removable by the
+    # worker: the work dir is cleaned up after the run, and the kept output
+    # (including vitest's coverage/ directory) can be deleted.
+    job_dir = Path(settings.storage_root) / "runs" / str(run["id"])
+    assert not (job_dir / "work").exists()
+    shutil.rmtree(job_dir)
 
 
 PROBES = r'''
