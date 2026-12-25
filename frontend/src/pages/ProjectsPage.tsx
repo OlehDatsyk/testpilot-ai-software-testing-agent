@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Archive, FolderGit2, Github, Plus, RefreshCw, Search, Sparkles, Trash2 } from 'lucide-react';
 import { api } from '../services/api';
 import { useApp } from '../hooks/AppContext';

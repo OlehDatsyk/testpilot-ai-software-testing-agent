@@ -7,7 +7,7 @@ import type { Analysis, Finding, Page, Project } from '../types/api';
 import { Badge, Button, Card, CodeBlock, EmptyState, ErrorNote, inputCls, Notice, PageHeader, Pager, Select, SeverityBadge, Spinner, Stat, StatusBadge, Tabs } from '../components/ui';
 import { DemoNotice, JobLine, useJob, WithProject } from '../features/shared';
 import { bytes, dateTime, SEVERITIES } from '../utils/format';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 export default function AnalysisPage() {
   return <WithProject>{(p) => <AnalysisView key={p.id} project={p} />}</WithProject>;

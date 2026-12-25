@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { NavLink, Outlet, useNavigate } from 'react-router';
 import {
   Bot, Bug, ChevronDown, FileText, FlaskConical, FolderGit2, Gauge, LayoutDashboard, LogOut, Menu, PlayCircle,
   ScanSearch, Settings, X,

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { Github, Unplug } from 'lucide-react';
 import { api } from '../services/api';
 import { useApp } from '../hooks/AppContext';

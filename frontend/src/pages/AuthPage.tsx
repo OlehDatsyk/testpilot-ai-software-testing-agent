@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { Link, Navigate, useNavigate } from 'react-router-dom';
+import { Link, Navigate, useNavigate } from 'react-router';
 import { ShieldCheck, FlaskConical, ScanSearch } from 'lucide-react';
 import { api } from '../services/api';
 import { useApp } from '../hooks/AppContext';

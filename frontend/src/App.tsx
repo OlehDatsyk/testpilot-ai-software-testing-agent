@@ -1,4 +1,4 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router';
 import { useApp } from './hooks/AppContext';
 import AppLayout from './layouts/AppLayout';
 import { Spinner } from './components/ui';
