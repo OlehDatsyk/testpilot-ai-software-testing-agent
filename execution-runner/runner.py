@@ -81,6 +81,14 @@ def main() -> int:
     ap.add_argument("--vitest-dir", default="/opt/runner")
     args = ap.parse_args()
 
+    # The container runs as a different uid (nobody) from the worker that
+    # later reads and deletes the job directory. Files and directories it
+    # creates (coverage/, .pytest_cache/, ...) must stay writable by that
+    # worker, or cleanup fails and a later run in the same directory errors
+    # with PermissionError. The host already makes the job dirs 0777 for the
+    # container; this keeps everything created inside them the same way.
+    os.umask(0)
+
     work, out = Path(args.work), Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     include_existing = args.include_existing == "1"
