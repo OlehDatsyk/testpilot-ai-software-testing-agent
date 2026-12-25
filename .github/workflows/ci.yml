@@ -49,7 +49,7 @@ jobs:
           pip install -r requirements-dev.txt
 
       - name: Lint
-        run: ruff check app tests
+        run: python -m ruff check app tests
 
       # The execution-sandbox tests (network/secret/host isolation of
       # untrusted test code) skip themselves without this image.
@@ -58,12 +58,12 @@ jobs:
         run: docker build -t testpilot-runner:latest .
 
       - name: Test (SQLite)
-        run: pytest -rs
+        run: python -m pytest -rs
 
       - name: Test (PostgreSQL)
         env:
           TEST_DATABASE_URL: postgresql+psycopg://testpilot:testpilot_ci_password@localhost:5432/testpilot_test
-        run: pytest -rs
+        run: python -m pytest -rs
 
   frontend:
     name: Frontend (typecheck + vitest + build)
